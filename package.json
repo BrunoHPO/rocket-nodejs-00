@@ -1,0 +1,21 @@
+{
+  "name": "rocket00-modulos-nativos",
+  "version": "1.0.0",
+  "description": "Rocketseat nodejs modulos nativos",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BrunoHPO/rocket-nodejs-00.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/BrunoHPO/rocket-nodejs-00/issues"
+  },
+  "homepage": "https://github.com/BrunoHPO/rocket-nodejs-00#readme"
+}
