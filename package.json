@@ -4,7 +4,7 @@
   "description": "Rocketseat nodejs modulos nativos",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node --env-file=.env.local --watch main.js"
   },
   "repository": {
     "type": "git",
